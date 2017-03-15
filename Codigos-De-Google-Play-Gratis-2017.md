@@ -1,0 +1,5 @@
+En el año 2017 aun no existía Gums Up y era muy complicado encontrar tarjetas regalo por Internet, no había tanta oferta ni mucho menos servicios como los que ofrece esta aplicación. Después de dos años se ha mejorado mucho y ha aparecido mucha oferta que puedes conseguir totalmente gratis.Comprar una tarjeta google play es una mala idea. Ahora puedes obtenerlas gratis a través de Gums Up. Las tiendas online de contenido digital son ahora la forma más nueva de mercado. Estos Códigos Play Store gratis se canjean en una cuenta de Google desde la que podrás descargarte apps, música, libros y mucho más.
+
+[Get it now click here](https://codigosdegoogleplaygratis2017.wordpress.com/2017/03/15/codigos-de-google-play-gratis-2017/)
+
+En Gums Up puedes obtener tarjetas regalo de Google Play consiguiendo los puntos (Gums) necesarios y cambiarlas por numerosos regalos. ¿Quieres conseguir una tarjeta prepago Google Play gratis? ¡Pues ya sabes cómo!
